@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send your vacancy — Space Unscripted</title>
+  <meta name="description" content="A digital home for people, ideas and opportunities across space.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html" aria-label="Space Unscripted home">
+        <img class="site-header__logo-img" src="assets/img/logo.png" alt="Space Unscripted">
+      </a>
+      <nav class="site-header__nav" aria-label="Main">
+        <a class="site-header__link" href="discover.html">Discover</a>
+        <a class="site-header__link" href="community.html">Community</a>
+        <a class="site-header__link" href="learn.html">Learn</a>
+        <a class="site-header__link" href="events.html">Events</a>
+        <a class="site-header__link site-header__link--active" href="careers.html" aria-current="page">Careers</a>
+        <a class="site-header__link" href="about.html">About</a>
+      </nav>
+      <a class="button button--primary button--small" href="about.html#contact">Join us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <svg class="page-hero__bg" aria-hidden="true" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet">
+        <ellipse class="page-hero__orbit" cx="400" cy="300" rx="360" ry="140" transform="rotate(-20 400 300)"></ellipse>
+        <ellipse class="page-hero__orbit page-hero__orbit--inner" cx="400" cy="300" rx="260" ry="96" transform="rotate(-20 400 300)"></ellipse>
+        <circle class="page-hero__planet" cx="720" cy="170" r="6"></circle>
+      </svg>
+      <div class="page-hero__inner container">
+        <nav class="page-hero__crumbs" aria-label="Breadcrumb"><a class="page-hero__crumb" href="index.html">Home</a><span aria-hidden="true">/</span><a class="page-hero__crumb" href="careers.html">Careers</a><span aria-hidden="true">/</span><span class="page-hero__crumb page-hero__crumb--current" aria-current="page">Send your vacancy</span></nav>
+        <h1 class="page-hero__title">Hiring?</h1>
+        <p class="page-hero__subtitle">A simple, controlled submission flow.</p>
+        <p class="page-hero__lead">Low friction for employers, fast access to potential talent.</p>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <p class="eyebrow">How it works</p>
+            <h2 class="section-head__title">From form to applicants in five steps.</h2>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="steps__item steps__item--accent">
+            <span class="steps__num">01</span>
+            <span class="steps__title">Submit</span>
+            <span class="steps__text">Employer submits a vacancy through a simple form.</span>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">02</span>
+            <span class="steps__title">Review</span>
+            <span class="steps__text">Space Unscripted reviews and approves the submission.</span>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">03</span>
+            <span class="steps__title">Publish</span>
+            <span class="steps__text">The vacancy appears in the opportunity directory.</span>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">04</span>
+            <span class="steps__title">Apply</span>
+            <span class="steps__text">Visitors click through to the employer's application page.</span>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">05</span>
+            <span class="steps__title">Expire</span>
+            <span class="steps__text">The vacancy expires automatically after its closing date.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--flush-top">
+      <div class="container">
+        <form class="form" action="#" method="post">
+          <h2 class="form__title">Send your vacancy</h2>
+          <div class="form__field">
+            <label class="form__label" for="v-org">Organisation</label>
+            <input class="form__input" id="v-org" name="organisation" type="text" required>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="v-email">Contact email</label>
+            <input class="form__input" id="v-email" name="email" type="email" required>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="v-title">Title</label>
+            <input class="form__input" id="v-title" name="title" type="text" required>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="v-type">Type</label>
+            <select class="form__select" id="v-type" name="type" required>
+              <option value="">Choose a type</option>
+              <option>Paid vacancy</option>
+              <option>Internship</option>
+              <option>Volunteering</option>
+              <option>Project collaboration</option>
+            </select>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="v-location">Location</label>
+            <input class="form__input" id="v-location" name="location" type="text" placeholder="City or Remote">
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="v-close">Closing date</label>
+            <input class="form__input" id="v-close" name="closing_date" type="date" required>
+            <span class="form__hint">The listing expires automatically after this date.</span>
+          </div>
+          <div class="form__field form__field--full">
+            <label class="form__label" for="v-url">Application link</label>
+            <input class="form__input" id="v-url" name="url" type="url" placeholder="https://" required>
+          </div>
+          <div class="form__field form__field--full">
+            <label class="form__label" for="v-desc">Short description</label>
+            <textarea class="form__textarea" id="v-desc" name="description" required></textarea>
+          </div>
+          <div class="form__actions">
+            <button class="button button--primary" type="submit">Send for review <span class="button__icon" aria-hidden="true">→</span></button>
+            <span class="form__hint">We review every submission before it is published.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--deep">
+    <svg class="site-footer__bg" aria-hidden="true" viewBox="0 0 800 400">
+      <ellipse class="site-footer__orbit site-footer__orbit--outer" cx="400" cy="200" rx="380" ry="130" transform="rotate(-14 400 200)"></ellipse>
+      <ellipse class="site-footer__orbit" cx="400" cy="200" rx="280" ry="90" transform="rotate(-14 400 200)"></ellipse>
+      <circle class="site-footer__planet" cx="88" cy="250" r="5"></circle>
+    </svg>
+    <div class="site-footer__top container">
+      <p class="site-footer__statement">Connect and <span class="site-footer__statement-accent">be connected.</span></p>
+      <a class="button button--primary" href="about.html#contact">Join us <span class="button__icon" aria-hidden="true">→</span></a>
+    </div>
+    <div class="site-footer__inner container">
+      <div class="site-footer__brand">
+        <img class="site-footer__logo" src="assets/img/logo.png" alt="Space Unscripted">
+        <p class="site-footer__tagline">A digital home for people, ideas and opportunities across space.</p>
+      </div>
+      <nav class="site-footer__col" aria-label="Explore">
+        <span class="site-footer__heading">EXPLORE</span>
+        <a class="site-footer__link" href="discover.html">Discover</a>
+        <a class="site-footer__link" href="community.html">Community</a>
+        <a class="site-footer__link" href="learn.html">Learn</a>
+        <a class="site-footer__link" href="events.html">Events</a>
+        <a class="site-footer__link" href="careers.html">Careers</a>
+      </nav>
+      <nav class="site-footer__col" aria-label="Work with us">
+        <span class="site-footer__heading">WORK WITH US</span>
+        <a class="site-footer__link" href="about.html#contact">Partnership requests</a>
+        <a class="site-footer__link" href="about.html#contact">Keynote requests</a>
+        <a class="site-footer__link" href="about.html#contact">Sponsorships</a>
+        <a class="site-footer__link" href="community.html">Members</a>
+      </nav>
+      <nav class="site-footer__col" aria-label="Contact">
+        <span class="site-footer__heading">CONTACT</span>
+        <a class="site-footer__link" href="about.html#contact">Contact us</a>
+        <a class="site-footer__link" href="#">LinkedIn</a>
+        <a class="site-footer__link" href="#">Facebook</a>
+        <a class="site-footer__link" href="#">Instagram</a>
+      </nav>
+    </div>
+    <div class="site-footer__bottom container">
+      <span>© 2026 SPACE UNSCRIPTED</span>
+      <span>WEBSITE MADE BY [NAME]</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

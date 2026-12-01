@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Discover — Space Unscripted</title>
+  <meta name="description" content="A digital home for people, ideas and opportunities across space.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html" aria-label="Space Unscripted home">
+        <img class="site-header__logo-img" src="assets/img/logo.png" alt="Space Unscripted">
+      </a>
+      <nav class="site-header__nav" aria-label="Main">
+        <a class="site-header__link site-header__link--active" href="discover.html" aria-current="page">Discover</a>
+        <a class="site-header__link" href="community.html">Community</a>
+        <a class="site-header__link" href="learn.html">Learn</a>
+        <a class="site-header__link" href="events.html">Events</a>
+        <a class="site-header__link" href="careers.html">Careers</a>
+        <a class="site-header__link" href="about.html">About</a>
+      </nav>
+      <a class="button button--primary button--small" href="about.html#contact">Join us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <svg class="page-hero__bg" aria-hidden="true" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet">
+        <ellipse class="page-hero__orbit" cx="400" cy="300" rx="360" ry="140" transform="rotate(-20 400 300)"></ellipse>
+        <ellipse class="page-hero__orbit page-hero__orbit--inner" cx="400" cy="300" rx="260" ry="96" transform="rotate(-20 400 300)"></ellipse>
+        <circle class="page-hero__planet" cx="720" cy="170" r="6"></circle>
+      </svg>
+      <div class="page-hero__inner container">
+        <nav class="page-hero__crumbs" aria-label="Breadcrumb"><a class="page-hero__crumb" href="index.html">Home</a><span aria-hidden="true">/</span><span class="page-hero__crumb page-hero__crumb--current" aria-current="page">Discover</span></nav>
+        <h1 class="page-hero__title">Discover</h1>
+        <p class="page-hero__subtitle">Space is bigger than you think.</p>
+        <p class="page-hero__lead">A practical guide to the landscape: understand how the space ecosystem fits together, then find the organisations, people and technologies relevant to you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <p class="eyebrow">Explore by</p>
+            <h2 class="section-head__title">Get to know the space ecosystem.</h2>
+            <p class="section-head__lead">Space is a network of technologies, disciplines and people.</p>
+          </div>
+        </div>
+        <nav class="chip-list chip-list--section" aria-label="Explore by">
+          <a class="chip chip--active" href="#directory">Countries</a>
+          <a class="chip" href="#directory">Organisations</a>
+          <a class="chip" href="#insights">Professionals</a>
+          <a class="chip" href="#topics">Technologies</a>
+        </nav>
+        <div class="grid" id="topics">
+          <a class="card card--topic" href="#">
+            <svg class="card__decor" aria-hidden="true" viewBox="0 0 200 120"><ellipse class="card__decor-orbit" cx="100" cy="60" rx="90" ry="34" transform="rotate(-20 100 60)"></ellipse><circle class="card__decor-planet" cx="172" cy="30" r="4"></circle></svg>
+            <span class="card__label">Topic</span>
+            <span class="card__title">Earth Observation</span>
+            <span class="card__text">Data and insights from our planet.</span>
+          </a>
+          <a class="card card--topic" href="#">
+            <svg class="card__decor" aria-hidden="true" viewBox="0 0 200 120"><ellipse class="card__decor-orbit" cx="100" cy="60" rx="90" ry="34" transform="rotate(14 100 60)"></ellipse><circle class="card__decor-planet" cx="172" cy="30" r="4"></circle></svg>
+            <span class="card__label">Topic</span>
+            <span class="card__title">Satellite Communications</span>
+            <span class="card__text">Connecting people and systems.</span>
+          </a>
+          <a class="card card--topic" href="#">
+            <svg class="card__decor" aria-hidden="true" viewBox="0 0 200 120"><ellipse class="card__decor-orbit" cx="100" cy="60" rx="90" ry="34" transform="rotate(-40 100 60)"></ellipse><circle class="card__decor-planet" cx="172" cy="30" r="4"></circle></svg>
+            <span class="card__label">Topic</span>
+            <span class="card__title">Launch &amp; Mobility</span>
+            <span class="card__text">Access to orbit and beyond.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bordered" id="directory">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <p class="eyebrow">Directory</p>
+            <h2 class="section-head__title">Organisations in the ecosystem.</h2>
+          </div>
+          <p class="section-head__aside">Agencies, companies, start-ups and institutions — searchable by country and technology.</p>
+        </div>
+        <form class="search" role="search" action="#">
+          <label class="search__label" for="org-search">Search organisations</label>
+          <input class="search__input" id="org-search" type="search" placeholder="Organisation, country or technology">
+          <button class="button button--primary" type="submit">Search</button>
+        </form>
+        <nav class="chip-list chip-list--section" aria-label="Filter organisations">
+          <a class="chip chip--active" href="#">All</a>
+          <a class="chip" href="#">Agencies</a>
+          <a class="chip" href="#">Industry</a>
+          <a class="chip" href="#">Start-ups</a>
+          <a class="chip" href="#">Research</a>
+        </nav>
+        <div class="list">
+          <a class="list-row" href="#">
+            <span class="list-row__meta">[Country]</span>
+            <span class="list-row__body">
+              <span class="list-row__tag">[Technology]</span>
+              <span class="list-row__title">[Organisation name]</span>
+              <span class="list-row__text">[One-line description of what the organisation does.]</span>
+            </span>
+            <span class="list-row__action">View →</span>
+          </a>
+          <a class="list-row" href="#">
+            <span class="list-row__meta">[Country]</span>
+            <span class="list-row__body">
+              <span class="list-row__tag">[Technology]</span>
+              <span class="list-row__title">[Organisation name]</span>
+              <span class="list-row__text">[One-line description of what the organisation does.]</span>
+            </span>
+            <span class="list-row__action">View →</span>
+          </a>
+          <a class="list-row" href="#">
+            <span class="list-row__meta">[Country]</span>
+            <span class="list-row__body">
+              <span class="list-row__tag">[Technology]</span>
+              <span class="list-row__title">[Organisation name]</span>
+              <span class="list-row__text">[One-line description of what the organisation does.]</span>
+            </span>
+            <span class="list-row__action">View →</span>
+          </a>
+        </div>
+        <p class="list__note">Listings will be filled from the organisation directory.</p>
+      </div>
+    </section>
+
+    <section class="section section--light" id="insights">
+      <div class="container">
+        <div class="section-head section-head--light">
+          <div class="section-head__text">
+            <p class="eyebrow">Inspirational professionals</p>
+            <h2 class="section-head__title">Why it is worth knowing.</h2>
+            <p class="section-head__lead">Accessible language, specific voices, useful insights — no jargon for its own sake.</p>
+          </div>
+        </div>
+        <div class="grid grid--tiles">
+          <a class="card card--tile" href="#">
+            <span class="card__label">Field notes</span>
+            <span class="card__title">Beyond the headlines</span>
+            <span class="card__text">What does the space economy look like beyond the headlines? A short explainer interview.</span>
+            <span class="card__cta">Read the interview →</span>
+          </a>
+          <a class="card card--tile" href="#">
+            <span class="card__label">People of space</span>
+            <span class="card__title">Unexpected careers</span>
+            <span class="card__text">Meet the people building unexpected careers in the sector — profiles from the Space Gala nominations.</span>
+            <span class="card__cta">See the profiles →</span>
+          </a>
+          <a class="card card--tile" href="#">
+            <span class="card__label">Unscripted questions</span>
+            <span class="card__title">Ask anything</span>
+            <span class="card__text">The questions newcomers are often afraid to ask, answered by the community.</span>
+            <span class="card__cta">Community Q&amp;A →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--flush-top" id="contribute">
+      <div class="container grid grid--wide">
+        <div class="cta-panel">
+          <p class="eyebrow">Contribute</p>
+          <h2 class="cta-panel__title">Have a story, project or idea to share?</h2>
+          <p class="cta-panel__text">Tell us about it — we feature real people, teams and projects from across the community.</p>
+          <div class="cta-panel__action"><a class="button button--dark" href="community.html#contribute">Contribute <span class="button__icon" aria-hidden="true">→</span></a></div>
+        </div>
+        <form class="newsletter" action="#" method="post">
+          <p class="eyebrow">Newsletter</p>
+          <h2 class="newsletter__title">Stay in the loop.</h2>
+          <p class="newsletter__text">New events, opportunities and stories — straight to your inbox.</p>
+          <label class="newsletter__label" for="newsletter-email">Email address</label>
+          <div class="newsletter__row">
+            <input class="newsletter__input" id="newsletter-email" name="email" type="email" placeholder="you@example.com" required>
+            <button class="button button--primary" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--deep">
+    <svg class="site-footer__bg" aria-hidden="true" viewBox="0 0 800 400">
+      <ellipse class="site-footer__orbit site-footer__orbit--outer" cx="400" cy="200" rx="380" ry="130" transform="rotate(-14 400 200)"></ellipse>
+      <ellipse class="site-footer__orbit" cx="400" cy="200" rx="280" ry="90" transform="rotate(-14 400 200)"></ellipse>
+      <circle class="site-footer__planet" cx="88" cy="250" r="5"></circle>
+    </svg>
+    <div class="site-footer__top container">
+      <p class="site-footer__statement">Connect and <span class="site-footer__statement-accent">be connected.</span></p>
+      <a class="button button--primary" href="about.html#contact">Join us <span class="button__icon" aria-hidden="true">→</span></a>
+    </div>
+    <div class="site-footer__inner container">
+      <div class="site-footer__brand">
+        <img class="site-footer__logo" src="assets/img/logo.png" alt="Space Unscripted">
+        <p class="site-footer__tagline">A digital home for people, ideas and opportunities across space.</p>
+      </div>
+      <nav class="site-footer__col" aria-label="Explore">
+        <span class="site-footer__heading">EXPLORE</span>
+        <a class="site-footer__link" href="discover.html">Discover</a>
+        <a class="site-footer__link" href="community.html">Community</a>
+        <a class="site-footer__link" href="learn.html">Learn</a>
+        <a class="site-footer__link" href="events.html">Events</a>
+        <a class="site-footer__link" href="careers.html">Careers</a>
+      </nav>
+      <nav class="site-footer__col" aria-label="Work with us">
+        <span class="site-footer__heading">WORK WITH US</span>
+        <a class="site-footer__link" href="about.html#contact">Partnership requests</a>
+        <a class="site-footer__link" href="about.html#contact">Keynote requests</a>
+        <a class="site-footer__link" href="about.html#contact">Sponsorships</a>
+        <a class="site-footer__link" href="community.html">Members</a>
+      </nav>
+      <nav class="site-footer__col" aria-label="Contact">
+        <span class="site-footer__heading">CONTACT</span>
+        <a class="site-footer__link" href="about.html#contact">Contact us</a>
+        <a class="site-footer__link" href="#">LinkedIn</a>
+        <a class="site-footer__link" href="#">Facebook</a>
+        <a class="site-footer__link" href="#">Instagram</a>
+      </nav>
+    </div>
+    <div class="site-footer__bottom container">
+      <span>© 2026 SPACE UNSCRIPTED</span>
+      <span>WEBSITE MADE BY [NAME]</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Events — Space Unscripted</title>
+  <meta name="description" content="A digital home for people, ideas and opportunities across space.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html" aria-label="Space Unscripted home">
+        <img class="site-header__logo-img" src="assets/img/logo.png" alt="Space Unscripted">
+      </a>
+      <nav class="site-header__nav" aria-label="Main">
+        <a class="site-header__link" href="discover.html">Discover</a>
+        <a class="site-header__link" href="community.html">Community</a>
+        <a class="site-header__link" href="learn.html">Learn</a>
+        <a class="site-header__link site-header__link--active" href="events.html" aria-current="page">Events</a>
+        <a class="site-header__link" href="careers.html">Careers</a>
+        <a class="site-header__link" href="about.html">About</a>
+      </nav>
+      <a class="button button--primary button--small" href="about.html#contact">Join us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <svg class="page-hero__bg" aria-hidden="true" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet">
+        <ellipse class="page-hero__orbit" cx="400" cy="300" rx="360" ry="140" transform="rotate(-20 400 300)"></ellipse>
+        <ellipse class="page-hero__orbit page-hero__orbit--inner" cx="400" cy="300" rx="260" ry="96" transform="rotate(-20 400 300)"></ellipse>
+        <circle class="page-hero__planet" cx="720" cy="170" r="6"></circle>
+      </svg>
+      <div class="page-hero__inner container">
+        <nav class="page-hero__crumbs" aria-label="Breadcrumb"><a class="page-hero__crumb" href="index.html">Home</a><span aria-hidden="true">/</span><span class="page-hero__crumb page-hero__crumb--current" aria-current="page">Events</span></nav>
+        <h1 class="page-hero__title">Events</h1>
+        <p class="page-hero__subtitle">Meet the community in person.</p>
+        <p class="page-hero__lead">Local meetups, international conferences and the annual Space Gala — online and offline.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <p class="eyebrow">Formats</p>
+            <h2 class="section-head__title">Find your kind of event.</h2>
+          </div>
+        </div>
+        <div class="grid">
+          <a class="card card--outline" href="#">
+            <span class="card__label">Local</span>
+            <span class="card__title">Local</span>
+            <span class="card__text">Meetups, talks and workshops near you.</span>
+            <span class="card__cta">See local events →</span>
+          </a>
+          <a class="card card--outline" href="#">
+            <span class="card__label">International</span>
+            <span class="card__title">International</span>
+            <span class="card__text">Share expertise, projects and partnerships through international events.</span>
+            <span class="card__cta">See international events →</span>
+          </a>
+          <a class="card card--accent" href="#gala">
+            <span class="card__label">Space Awards</span>
+            <span class="card__title">Space Gala</span>
+            <span class="card__text">Nominate a professional who works in the space ecosystem and contributes to this field.</span>
+            <span class="card__cta">Nominate →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bordered">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__text">
+            <p class="eyebrow">Upcoming</p>
+            <h2 class="section-head__title">What's next.</h2>
+          </div>
+          <a class="section-head__link" href="#">Add to calendar →</a>
+        </div>
+        <nav class="chip-list chip-list--section" aria-label="Filter events">
+          <a class="chip chip--active" href="#">All</a>
+          <a class="chip" href="#">Local</a>
+          <a class="chip" href="#">International</a>
+          <a class="chip" href="#">Online</a>
+          <a class="chip" href="#">Offline</a>
+        </nav>
+        <div class="list">
+          <a class="list-row" href="#">
+            <span class="list-row__meta">[Date] · [City]</span>
+            <span class="list-row__body">
+              <span class="list-row__tag">[Local]</span>
+              <span class="list-row__title">[Event title]</span>
+              <span class="list-row__text">[Short description · venue]</span>
+            </span>
+            <span class="list-row__action">Details →</span>
+          </a>
+          <a class="list-row" href="#">
+            <span class="list-row__meta">[Date] · Online</span>
+            <span class="list-row__body">
+              <span class="list-row__tag">[Online]</span>
+              <span class="list-row__title">[Event title]</span>
+              <span class="list-row__text">[Short description · platform]</span>
+            </span>
+            <span class="list-row__action">Details →</span>
+          </a>
+          <a class="list-row" href="#">
+            <span class="list-row__meta">[Date] · [City]</span>
+            <span class="list-row__body">
+              <span class="list-row__tag">[International]</span>
+              <span class="list-row__title">[Event title]</span>
+              <span class="list-row__text">[Short description · venue]</span>
+            </span>
+            <span class="list-row__action">Details →</span>
+          </a>
+        </div>
+        <p class="list__note">Events are listed with up-to-date dates so they can be indexed by search engines.</p>
+      </div>
+    </section>
+
+    <section class="section section--light" id="gala">
+      <div class="container split">
+        <div class="split__main">
+          <p class="eyebrow">Space Gala · Space Awards</p>
+          <h2 class="statement">Celebrate the people <span class="statement__accent">behind space.</span></h2>
+        </div>
+        <div class="split__aside prose">
+          <p>Each year the Space Gala recognises professionals who contribute to the space ecosystem — in research, industry, education and community.</p>
+          <p>Know someone who deserves it? Nominate them.</p>
+          <div><a class="button button--dark" href="#">Nominate a professional <span class="button__icon" aria-hidden="true">→</span></a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section " id="contribute">
+      <div class="container grid grid--wide">
+        <div class="cta-panel">
+          <p class="eyebrow">Contribute</p>
+          <h2 class="cta-panel__title">Have a story, project or idea to share?</h2>
+          <p class="cta-panel__text">Tell us about it — we feature real people, teams and projects from across the community.</p>
+          <div class="cta-panel__action"><a class="button button--dark" href="community.html#contribute">Contribute <span class="button__icon" aria-hidden="true">→</span></a></div>
+        </div>
+        <form class="newsletter" action="#" method="post">
+          <p class="eyebrow">Newsletter</p>
+          <h2 class="newsletter__title">Stay in the loop.</h2>
+          <p class="newsletter__text">New events, opportunities and stories — straight to your inbox.</p>
+          <label class="newsletter__label" for="newsletter-email">Email address</label>
+          <div class="newsletter__row">
+            <input class="newsletter__input" id="newsletter-email" name="email" type="email" placeholder="you@example.com" required>
+            <button class="button button--primary" type="submit">Subscribe</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer site-footer--deep">
+    <svg class="site-footer__bg" aria-hidden="true" viewBox="0 0 800 400">
+      <ellipse class="site-footer__orbit site-footer__orbit--outer" cx="400" cy="200" rx="380" ry="130" transform="rotate(-14 400 200)"></ellipse>
+      <ellipse class="site-footer__orbit" cx="400" cy="200" rx="280" ry="90" transform="rotate(-14 400 200)"></ellipse>
+      <circle class="site-footer__planet" cx="88" cy="250" r="5"></circle>
+    </svg>
+    <div class="site-footer__top container">
+      <p class="site-footer__statement">Connect and <span class="site-footer__statement-accent">be connected.</span></p>
+      <a class="button button--primary" href="about.html#contact">Join us <span class="button__icon" aria-hidden="true">→</span></a>
+    </div>
+    <div class="site-footer__inner container">
+      <div class="site-footer__brand">
+        <img class="site-footer__logo" src="assets/img/logo.png" alt="Space Unscripted">
+        <p class="site-footer__tagline">A digital home for people, ideas and opportunities across space.</p>
+      </div>
+      <nav class="site-footer__col" aria-label="Explore">
+        <span class="site-footer__heading">EXPLORE</span>
+        <a class="site-footer__link" href="discover.html">Discover</a>
+        <a class="site-footer__link" href="community.html">Community</a>
+        <a class="site-footer__link" href="learn.html">Learn</a>
+        <a class="site-footer__link" href="events.html">Events</a>
+        <a class="site-footer__link" href="careers.html">Careers</a>
+      </nav>
+      <nav class="site-footer__col" aria-label="Work with us">
+        <span class="site-footer__heading">WORK WITH US</span>
+        <a class="site-footer__link" href="about.html#contact">Partnership requests</a>
+        <a class="site-footer__link" href="about.html#contact">Keynote requests</a>
+        <a class="site-footer__link" href="about.html#contact">Sponsorships</a>
+        <a class="site-footer__link" href="community.html">Members</a>
+      </nav>
+      <nav class="site-footer__col" aria-label="Contact">
+        <span class="site-footer__heading">CONTACT</span>
+        <a class="site-footer__link" href="about.html#contact">Contact us</a>
+        <a class="site-footer__link" href="#">LinkedIn</a>
+        <a class="site-footer__link" href="#">Facebook</a>
+        <a class="site-footer__link" href="#">Instagram</a>
+      </nav>
+    </div>
+    <div class="site-footer__bottom container">
+      <span>© 2026 SPACE UNSCRIPTED</span>
+      <span>WEBSITE MADE BY [NAME]</span>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
